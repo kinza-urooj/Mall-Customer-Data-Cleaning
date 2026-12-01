@@ -1,0 +1,2 @@
+original_rows,original_columns,final_rows,final_columns,duplicates_removed,missing_values_remaining,final_duplicates,invalid_age_records,invalid_income_records,invalid_spending_score_records,cleaning_status
+200,5,200,5,0,0,0,0,0,0,Completed
